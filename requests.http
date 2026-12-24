@@ -1,0 +1,28 @@
+### 1. Check Order Service
+GET http://localhost:4001/health
+
+### 2. Check Inventory Service
+GET http://localhost:4002/health
+
+### 3. Get Inventory
+GET http://localhost:4002/inventory
+
+### 4. Create an order
+POST http://localhost:4001/orders
+Content-Type: application/json
+
+{
+  "customerId": "CUST-101",
+  "productId": "laptop",
+  "quantity": 2
+}
+
+### 5. Test insufficient stock
+POST http://localhost:4001/orders
+Content-Type: application/json
+
+{
+  "customerId": "CUST-102",
+  "productId": "laptop",
+  "quantity": 20
+}
