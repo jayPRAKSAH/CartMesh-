@@ -1,7 +1,7 @@
 {
-    "name": "order-service",
+    "name": "inventory-service",
     "version": "1.0.0",
-    "description": "CartMesh Order Microservice",
+    "description": "CartMesh Inventory Microservice",
     "main": "server.js",
     "scripts": {
         "start": "node server.js",
